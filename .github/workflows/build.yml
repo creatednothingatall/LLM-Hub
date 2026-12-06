@@ -13,6 +13,9 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'ndk;29.0.13113456'
       - name: Enable Pro Flag
         run: echo "DEBUG_PREMIUM=true" >> local.properties
       - name: Build APK
